@@ -114,9 +114,9 @@ El análisis muestra cómo factores como la plataforma, el género y la región 
 ┣ 📂 docs
 ┗ 📄 README.md
 
-
 ---
 
 ## 👤 Autor
 **Bryan Hernandez Solis**  
 Data Analyst Jr  
+| SQL | Looker Studio | Excel
